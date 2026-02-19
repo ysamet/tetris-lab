@@ -254,7 +254,7 @@ class Tetris:
         Draw the high score leaderboard on the screen.
         """
         # Draw leaderboard background
-        leaderboard_x = GRID_WIDTH * GRID_SIZE + 20
+        leaderboard_x = GRID_WIDTH * GRID_SIZE + 200
         leaderboard_y = 150  # Moved down to avoid overlap with next piece preview
         leaderboard_width = 200
         leaderboard_height = 350  # Increased height to fit all scores with proper spacing
