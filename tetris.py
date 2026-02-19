@@ -29,7 +29,7 @@ except Exception as e:
     sys.exit(1)
 
 # Game Constants
-SCREEN_WIDTH = 800    # Width of the game window in pixels
+SCREEN_WIDTH = 900    # Width of the game window in pixels
 SCREEN_HEIGHT = 600   # Height of the game window in pixels
 GRID_SIZE = 30        # Size of each grid cell in pixels
 GRID_WIDTH = 10       # Number of columns in the game grid
