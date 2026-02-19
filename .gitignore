@@ -11,6 +11,9 @@ env/
 .DS_Store
 Thumbs.db
 
+# Runtime data files
+scores.json
+
 # Logs
 *.log
 
