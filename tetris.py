@@ -555,7 +555,7 @@ class Tetris:
         while True:  # Outer loop for multiple games
             print("Starting game loop...")
             fall_time = 0
-            fall_speed = 0.5  # seconds
+            fall_speed = 0.75  # seconds
             self.game_over = False
             self.score = 0
             self.level = 1
